@@ -1,0 +1,44 @@
+[workspace]
+resolver = "2"
+members = [
+    "game",
+    "crates/game_core",
+    "crates/game_world",
+    "crates/game_player",
+    "crates/game_combat",
+    "crates/game_ai",
+    "crates/game_vehicles",
+    "crates/game_missions",
+    "crates/game_inventory",
+    "crates/game_save",
+    "crates/game_ui",
+]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.97.1"
+license = "UNLICENSED"
+
+[workspace.dependencies]
+bevy = { version = "=0.20.1", default-features = false, features = [
+    "default_app",
+    "default_font",
+    "std",
+    "multi_threaded",
+    "bevy_winit",
+    "bevy_window",
+    "keyboard",
+    "x11",
+    "3d_bevy_render",
+    "scene",
+] }
+game_core = { path = "crates/game_core" }
+game_world = { path = "crates/game_world" }
+game_player = { path = "crates/game_player" }
+game_combat = { path = "crates/game_combat" }
+game_ai = { path = "crates/game_ai" }
+game_vehicles = { path = "crates/game_vehicles" }
+game_missions = { path = "crates/game_missions" }
+game_inventory = { path = "crates/game_inventory" }
+game_save = { path = "crates/game_save" }
+game_ui = { path = "crates/game_ui" }

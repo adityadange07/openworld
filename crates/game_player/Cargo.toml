@@ -1,0 +1,10 @@
+[package]
+name = "game_player"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+bevy.workspace = true
+game_core.workspace = true

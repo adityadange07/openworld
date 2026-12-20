@@ -1,0 +1,19 @@
+[package]
+name = "openworld-game"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+bevy.workspace = true
+game_core.workspace = true
+game_world.workspace = true
+game_player.workspace = true
+game_combat.workspace = true
+game_ai.workspace = true
+game_vehicles.workspace = true
+game_missions.workspace = true
+game_inventory.workspace = true
+game_save.workspace = true
+game_ui.workspace = true
